@@ -5,9 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MyFolio-Regjistrohu</title>
     <link rel="stylesheet" href="styles.css">
-    
+
 </head>
 <body>
+     <header>    
+    <h1>MyFolio</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="projektet.html">Projektet</a></li>
+            <li><a href="kontakti.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+        <main>
+            <section id="hyrja">
+                <h2>Krijo portofolin tend ne pak minuta</h2>
+                <p>Regjistohu,shto projektet e tua dhe ndaje linkun me kedo.</p>
+                <a href="register.html">Register</a>
+            </section>
+            <section id="Si Funksionon">
+                <h2>Si Funksionon</h2>
+                <ol>
+                    <li>Regjistrohu</li>
+                    <li>Shto projektet e tua</li>
+                    <li>Ndaje linkun me te tjeret </li>
+                </ol>
+            </section>
+            <section id="Projektet">
+                <h2>Shembuj Portofolesh</h2>
+                <img src="images/zhvillues.jpg" alt="Portofoli zhvillues" width="300">
+                <img src="images/dizajner.jpg" alt="Portofoli dizajner" width="300">
+                <img src="images/fotograf.jpg" alt="Portofoli fotograf" width="300">
+            </section>
+
+            <section>
+                <h2>Regjistrou</h2>
+                <form action="#" method="post">
+                     <label for="emri">Emri dhe Mbiemri:</label>
+                     <input type="text" id="emri" name="emri">
+                     <label for="email">Email:</label>
+                     <input type="email" id="email" name="email">
+                     <label for="fjalkalimi">Password:</label>
+                     <input type="password" id="fjalkalimi" name="fjalkalimi">
+                     <label for="qyteti">Qyteti:</label>
+                     <input type="text" id="qyteti" name="qyteti">
+                    <select id="qyteti" name="qyteti">
+                        <option value="Prishtin">Prishtin</option>
+                        <option value="Peje">Peje</option>
+                        <option value="Gjakov">Gjakov</option>
+                        <option value="Prizren">Prizren</option>
+                    </select>
+                        <input type="radio" id="mashkull" name="gjinia" value="Mashkull">
+                        <label for="mashkull">Mashkull</label>
+                        <input type="radio" id="femer" name="gjinia" value="Femer">
+                        <label for="femer">Femer</label>
+                        <input type="checkbox" id="term" name="term" required>
+                        <input type="submit" value="Regjistrohu">
+
+                </form>
+            </section>
+        </main>
+    </nav>
+
+    </header>
+    
     
 </body>
 </html>
